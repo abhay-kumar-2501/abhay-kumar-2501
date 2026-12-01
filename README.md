@@ -15,8 +15,8 @@ Finance and economics student at Penn State (B.S. Finance and B.S. Economics, cl
 
 ## Research
 
-| Project | Question and result | Code |
+| Project | Question and answer | Code |
 |---|---|---|
-| Rain Gauge | Does heavy rain on the Chicago–New Jersey microwave path slow high-frequency ES→SPY lead-lag? A pre-registered test on exchange tick data and NOAA radar came back null. The 3.95 ms microwave edge survives storms, and a signal-injection check rules out more than about 4% of fast responses being delayed to fiber speed. | [rain-gauge](https://github.com/abhay-kumar-2501/rain-gauge) |
+| Rain Gauge | **Does heavy rain slow Wall Street's fastest connection? No.** Trading firms send prices from Chicago to New Jersey over microwave towers, and rain weakens microwaves. A test fixed in advance, on real exchange data and weather radar, found no detectable slowdown during big storms. Many competing tower networks mean one storm can't block them all. | [rain-gauge](https://github.com/abhay-kumar-2501/rain-gauge) |
 
 Other research write-ups (news sentiment against the S&P 500, and an AI-agent pricing simulation) are on the [personal site](https://abhay-kumar-2501.github.io/work/).
